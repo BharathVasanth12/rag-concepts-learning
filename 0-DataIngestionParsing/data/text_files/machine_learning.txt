@@ -1,0 +1,20 @@
+Machine learning allows systems to learn from data patterns.
+Supervised learning uses labeled examples for training.
+Unsupervised learning discovers hidden structures in data.
+Feature engineering can improve model performance significantly.
+Data quality strongly influences model reliability and accuracy.
+Train, validation, and test splits prevent data leakage.
+Evaluation metrics must match business problem objectives.
+For classification, precision and recall are commonly used.
+For regression, MAE and RMSE are common choices.
+Overfitting happens when a model memorizes training data.
+Regularization techniques help reduce overfitting risk.
+Cross validation gives more stable performance estimates.
+Model explainability is important for sensitive applications.
+Bias in data can create unfair model outcomes.
+Monitoring is required after deployment in production.
+Data drift can reduce model effectiveness over time.
+Retraining strategies keep performance aligned with reality.
+Experiment tracking improves reproducibility and collaboration.
+Versioning data and models supports better governance.
+MLOps practices connect experimentation with reliable delivery.

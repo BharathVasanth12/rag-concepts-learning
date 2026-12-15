@@ -1,0 +1,20 @@
+Python is a popular programming language for machine learning.
+It is known for simple syntax and a large ecosystem of libraries.
+In RAG projects, Python is often used for ingestion pipelines.
+A pipeline starts by loading raw data from files or databases.
+The next step is cleaning and normalizing noisy content.
+After cleaning, we convert each input into document objects.
+Metadata is attached to each document for traceability.
+Useful metadata includes source, page, and creation date.
+Then we split documents into smaller chunks for retrieval.
+Chunking helps large language models process context efficiently.
+A chunk size can be tuned based on token limits.
+Overlap between chunks helps preserve semantic continuity.
+Too much overlap increases storage and compute costs.
+Too little overlap can lose context between sections.
+Balanced chunking improves downstream retrieval quality.
+After chunking, embeddings are generated for each chunk.
+Embeddings capture semantic meaning in vector form.
+Vectors are stored in a vector database for fast search.
+At query time, similar chunks are retrieved as context.
+The model then uses that context to generate grounded answers.

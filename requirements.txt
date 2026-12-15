@@ -1,0 +1,45 @@
+# LangChain and LangGraph
+langchain
+langgraph
+langgraph-supervisor
+
+# Tokenization
+tiktoken
+
+# Community
+langchain-community
+langchain_experimental
+
+# File Parsing
+pypdf
+pymupdf
+pdfminer
+docx2txt
+openpyxl
+unstructured
+python-docx
+msoffcrypto-tool
+ipykernel
+wikipedia
+
+# Utilities
+jq
+python-dotenv
+matplotlib
+pandas
+arxiv<4
+
+# Vector Databases
+chromadb
+faiss-cpu
+rank_bm25
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+langchain-openai
+langchain-groq
+langchain_ollama
+
+# SSL Certificates
+pip-system-certs

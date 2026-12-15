@@ -1,0 +1,6 @@
+LangChain is a framework for building applications with LLMs.
+LangChain is a popular open-source framework used by developers to build applications powered by Large Language Models (LLMs). It acts as an abstraction layer that simplifies combining LLMs with external data sources, tools, databases, and memory structures.
+You can create chains, agents, memory, and retrievers.
+The Eiffel Tower is located in Paris.
+France is a popular tourist destination.
+Langchain provides modular abstractions to combine LLMs with tools like OpenAI and Pinecone.
